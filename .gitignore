@@ -1,0 +1,9 @@
+# 编辑器备份文件
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

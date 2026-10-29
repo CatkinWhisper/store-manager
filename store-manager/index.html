@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>电动工具商店管理系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <span class="logo">🔧 工具商店</span>
+    <button class="nav-tab active" data-page="dashboard">📊 总览</button>
+    <button class="nav-tab" data-page="modeling">🏗️ 建模</button>
+    <button class="nav-tab" data-page="products">📦 商品</button>
+    <button class="nav-tab" data-page="visualize">🗺️ 可视化</button>
+    <button class="nav-tab" data-page="logs">📋 日志</button>
+    <button class="nav-tab" data-page="settings">⚙️ 设置</button>
+  </nav>
+
+  <div class="main-content">
+    <div id="page-dashboard" class="page active"></div>
+    <div id="page-modeling" class="page"></div>
+    <div id="page-products" class="page"></div>
+    <div id="page-visualize" class="page"></div>
+    <div id="page-logs" class="page"></div>
+    <div id="page-settings" class="page"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <script src="lib/sql-wasm.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/product-manager.js"></script>
+  <script src="js/store-editor.js"></script>
+  <script src="js/store-view.js"></script>
+  <script src="js/shelf-view.js"></script>
+  <script src="js/inventory.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/export-import.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
